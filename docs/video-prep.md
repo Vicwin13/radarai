@@ -90,3 +90,4 @@ Everything you need to record a confident, under-7-minute video. Read this befor
 - Keep responses' **Pretty view** on so the JSON is readable on camera.
 - Practice once end-to-end with a timer — the demo should take ~3 minutes.
 - Face visible, communicate continuously, single continuous recording.
+**Published Postman docs:** https://documenter.getpostman.com/view/29660512/2sBYAq1Dzx

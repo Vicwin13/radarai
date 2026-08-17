@@ -37,6 +37,14 @@ Built for the **Learnable 25/26 Standardisation Test**.
 | GET | `/api/tools/popular?limit=10` | ❌ | Most upvoted tools first |
 | GET | `/api/tools/:id/related?limit=5` | ❌ | Tools related to a specific tool |
 
+## Postman Documentation
+
+The full interactive API documentation is published on Postman:
+
+👉 **https://documenter.getpostman.com/view/29660512/2sBYAq1Dzx**
+
+The collection covers all 7 endpoints (register, login, submit tool, upvote, recent, popular, related) with sample request bodies, descriptions, and automatic JWT token capture on login — exactly as demoed.
+
 ## Getting Started
 
 ### 1. Prerequisites
@@ -117,14 +125,6 @@ radarai/
 │   │   └── tools.js
 │   └── server.js             # Express app entry point
 ├── seed/seed.js              # seeds 24 tools + demo user
-├── postman/RadarAI.postman_collection.json
+├── test/api-test.js          # end-to-end API test suite (15 checks)
 ├── docs/video-prep.md        # cheat sheet for the demo video
 └── .env.example
-```
-
-## Postman Documentation
-
-Import `postman/RadarAI.postman_collection.json` into Postman. The collection:
-- Auto-saves the JWT token to a `token` variable after Login/Register
-- Includes all 7 endpoints with sample bodies and descriptions
-- Points at `http://localhost:5000` by default (configurable via the `baseUrl` variable)

@@ -7,7 +7,19 @@ node_modules/
 # Logs
 logs/
 *.log
+server.log
 npm-debug.log*
+
+# Video recordings (assignment video stays out of the repo)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+recordings/
+
+# Postman collection (submitted via published Postman docs link instead)
+postman/
 
 # OS files
 .DS_Store
