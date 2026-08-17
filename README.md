@@ -89,7 +89,7 @@ npm run dev
 npm start
 ```
 
-The API runs on `http://localhost:5000`.
+The API runs on `http://localhost:5000` || `https://radarai.onrender.com/`.
 
 ## Design Decisions
 
